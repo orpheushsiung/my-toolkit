@@ -1,0 +1,13 @@
+{
+  "name": "my-toolkit-marketplace",
+  "owner": {
+    "name": "Orpheus"
+  },
+  "plugins": [
+    {
+      "name": "my-toolkit",
+      "source": "./",
+      "description": "我的個人開發工具包"
+    }
+  ]
+}

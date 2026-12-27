@@ -1,0 +1,8 @@
+{
+  "name": "my-toolkit",
+  "version": "1.0.0",
+  "description": "我的個人開發工具包，整合程式碼審查與自動 commit 流程",
+  "author": {
+    "name": "Orpheus"
+  }
+}
